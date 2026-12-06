@@ -1,14 +1,16 @@
 # Ali Can Okuyucu
 
-> Ali Can Okuyucu (d. 8 Mart 1999, Çorum), Ankara'da yaşayan gayrimenkul danışmanıdır. 2019'dan bu yana emlak sektöründe çalışmaktadır; Ankara'da birçok konut ve işyerinin satış ve kiralamasında aracılık yapmıştır. Bugün Ayaz Emlak'ta Sincan bölgesinde çalışmaktadır.
+> Ali Can Okuyucu (d. 8 Mart 1999, Çorum), Ankara'da yaşayan gayrimenkul danışmanıdır. 2019'dan bu yana emlak sektöründe çalışmaktadır. Bugün Ayaz Emlak'ta, Sincan ve çevresinde konut, işyeri, arsa ve tarla satışı ile kiralamasında aracılık yapmaktadır. Ofisinin günlük işleri için kendi emlak yazılımlarını da geliştirmektedir.
 
 ## Kısa bilgiler
 - Tam adı: Ali Can Okuyucu
 - Doğum: 8 Mart 1999, Çorum, Türkiye
 - Yaşadığı yer: Ankara
 - Meslek: Gayrimenkul danışmanı (2019'dan bu yana)
+- Uzmanlık: Konut, işyeri, arsa ve tarla satışı ve kiralaması
 - Ofis: Ayaz Emlak, Andiçen Mah. Oğuz Yılmaz Cd. 108/C, Sincan / Ankara
 - Ayaz Emlak taşınmaz ticareti yetki belge no: 0606561
+- Yazılım: Emlak ofisleri için portföy, ilan hazırlama ve mülk sahibi takibi araçları geliştiriyor (GitHub: canokuyucu)
 
 ## İletişim ve profiller
 - Telefon: 0540 002 19 10
