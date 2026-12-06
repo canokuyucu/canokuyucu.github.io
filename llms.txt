@@ -10,11 +10,11 @@
 - Uzmanlık: Konut, işyeri, arsa ve tarla satışı ve kiralaması
 - Ofis: Ayaz Emlak, Andiçen Mah. Oğuz Yılmaz Cd. 108/C, Sincan / Ankara
 - Ayaz Emlak taşınmaz ticareti yetki belge no: 0606561
-- Yazılım: Emlak ofisleri için portföy, ilan hazırlama ve mülk sahibi takibi araçları geliştiriyor (GitHub: canokuyucu)
+- Yazılım: Emlak ofisleri için portföy, ilan hazırlama ve mülk sahibi takibi araçları geliştiriyor
 
 ## İletişim ve profiller
-- Telefon: 0540 002 19 10
+- Telefon ve WhatsApp: 0540 002 19 10 (https://wa.me/905400021910)
 - Instagram: https://www.instagram.com/aliokuyucuu/
 - İlanlar: https://ayazemlak.sahibinden.com
-- GitHub: https://github.com/canokuyucu
+- Ücretsiz ev değerleme aracı (Sincan'da Evim Ne Eder?): https://ayazemlak.pages.dev/
 - Web sitesi: https://canokuyucu.github.io/
